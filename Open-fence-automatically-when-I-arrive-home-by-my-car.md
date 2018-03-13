@@ -1,4 +1,4 @@
-I've set up some automations to open the fence whan I arrive home with my car.
+I've set up one automation to open the fence whan I arrive home with my car.
 
 ## Requirements:
 ### Hardware:
