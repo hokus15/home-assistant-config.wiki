@@ -1,4 +1,4 @@
-* Activate/deactivate motion detection, heating and Chrismas tree lights based on presence
+* Activate/deactivate motion detection, heating and Christmas tree lights based on presence
 * Turn on outside lights at sunset (+15 minutes)
 * Turn off outside lights at night (at 00:15)
 * When the outside lights have been turned on at late night (later than 00:15) and before 9AM, turn them off after 5 minutes
