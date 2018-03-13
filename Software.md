@@ -1,4 +1,4 @@
-Software installed on the Pi:
+### Software installed in the Pi:
 * [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
 * [Nmap](https://nmap.org/)
 * [Apache2](https://httpd.apache.org/)
@@ -13,7 +13,7 @@ Software installed on the Pi:
 * [Dasher](https://github.com/maddox/dasher)
 * [Let's Encrypt](https://letsencrypt.org/)
 
-Software installed in mobile devices:
+### Software installed in mobile devices:
 * [Telegram](https://www.telegram.org/)
 * [Tasker](http://tasker.dinglisch.net)
 * [MQTT Publisher Plugin](https://play.google.com/store/apps/details?id=net.nosybore.mqttpublishplugin)
