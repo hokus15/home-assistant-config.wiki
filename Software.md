@@ -14,7 +14,7 @@ Software installed on the Pi:
 * [Let's Encrypt](https://letsencrypt.org/)
 
 Software installed in mobile devices:
-* [Telegram](https://www.telegram.org/).
-* [Tasker](http://tasker.dinglisch.net).
-* [MQTT Publisher Plugin](https://play.google.com/store/apps/details?id=net.nosybore.mqttpublishplugin).
-* [Beacon Locator](https://play.google.com/store/apps/details?id=com.samebits.beacon.locator) app.
+* [Telegram](https://www.telegram.org/)
+* [Tasker](http://tasker.dinglisch.net)
+* [MQTT Publisher Plugin](https://play.google.com/store/apps/details?id=net.nosybore.mqttpublishplugin)
+* [Beacon Locator](https://play.google.com/store/apps/details?id=com.samebits.beacon.locator) app
