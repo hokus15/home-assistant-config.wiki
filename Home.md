@@ -4,6 +4,6 @@
 * [Automations](https://github.com/hokus15/home-assistant-config/wiki/Automations)
 * [Presence detection](https://github.com/hokus15/home-assistant-config/wiki/Presence-detection)
 * [Home security](https://github.com/hokus15/home-assistant-config/wiki/Home-Security)
-* [UPS](https://github.com/hokus15/home-assistant-config/wiki/UPS)
+* [Monitor UPS status](https://github.com/hokus15/home-assistant-config/wiki/Monitor-UPS-status)
 * [Monitor printer ink levels](https://github.com/hokus15/home-assistant-config/wiki/Monitor-printer-ink-levels)
 * [Amazon Dash button](https://github.com/hokus15/home-assistant-config/wiki/Amazon-Dash-button)
