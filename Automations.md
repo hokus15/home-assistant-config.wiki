@@ -9,3 +9,4 @@
 * Notify when the UPS battery has to be replaced.
 * Notify if fence is open for more than 10 minutes.
 * Turn on swimming pool pump based on water temperature (colder water less time on based ion a formula) and turn it off just before the peak electricity price.
+* Open fence when I arrive Home by my car. See detailed information of this automation in [this page](https://github.com/hokus15/home-assistant-config/wiki/Open-fence-automatically-when-I-arrive-home-by-my-car).
