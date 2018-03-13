@@ -1,4 +1,4 @@
-## Software on the Pi:
+This is the list of software installed on the Pi:
 * [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
 * [Nmap](https://nmap.org/)
 * [Apache2](https://httpd.apache.org/)
