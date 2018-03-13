@@ -1,0 +1,1 @@
+Open fence automatically when I arrive home by my car
