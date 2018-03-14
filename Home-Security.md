@@ -51,14 +51,12 @@ It gets 2 parameters:
   1. Name of the snapshot file name
   2. Name of the camera that triggered the alarm
 
-To run the script without providing a password to Home-Assistant, I've added `127.0.0.1` to `trusted_networks` list in `configuration.yaml` file.
-
 This is how the script looks like:
 ```
 #!/bin/sh
 alarm_status=`mosquitto_sub --cafile /etc/ssl/certs/ca-certificates.crt -h <mqtt_host> -p <mqtt_port> -u <mqtt_user> -P <mqtt_password> -t "home/camera/$2/alarm" -C 1`
 if [ $alarm_status -eq 0 ]; then
-    curl -s -X POST -H "Content-Type: application/json" -d '{"data": {"file": "'$1'", "camera": "'$2'"}}' "http://localhost:8123/api/services/script/notify_motion_detection"
+    curl -s -X POST -H "Content-Type: application/json" -H "x-ha-access: <ha-passowrd>" -d '{"data": {"file": "'$1'", "camera": "'$2'"}}' "http://localhost:8123/api/services/script/notify_motion_detection"
 fi
 ```
 
