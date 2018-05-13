@@ -27,4 +27,4 @@ List of devices controlled by Home-Assistant.
 * HP Photosmart 5520 printer
 * QNAP TS-110 NAS
 * Amazon Dash button
-* Sonoff basic with TASMOTA firmware (to control swimming pool pump)
+* Sonoff basic with [Tasmota](https://github.com/arendst/Sonoff-Tasmota) (to control swimming pool pump)
