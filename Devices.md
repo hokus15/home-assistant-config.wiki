@@ -24,7 +24,7 @@ List of devices controlled by Home-Assistant.
 * Efergy energy meter
 * HP Photosmart 5520 printer
 * QNAP TS-110 NAS
-* Sonoff TH10 with DS18B20 sensor to monitor water temperature with [Tasmota](https://github.com/arendst/Sonoff-Tasmota) (to control swimming pool pump)
+* Sonoff TH10 (to control swimming pool pump) with DS18B20 sensor (to monitor water temperature) with [Tasmota](https://github.com/arendst/Sonoff-Tasmota) firmware
 * ~~WeMo Insight (to control swimming pool pump)~~
 * ~~WeMo Switch (to control night light)~~
 * ~~Amazon Dash button~~
