@@ -2,11 +2,11 @@ List of devices controlled by Home-Assistant.
 ### Z-Wave devices:
 * AEOTEC Z-Stick Gen5
 * 3 x Fibaro Door / Window Sensor FGK-10x (one of them with a DS18B20 temperature sensor)
-* ~~1 x Fibaro Door / Window Sensor FGK-10x with a waterproof DS18B20 temperature sensor to measure swimming pool water temperature~~
 * Fibaro FGMS-001 Motion Sensor
 * Fibaro FGS-223 Double switch 2
 * Swiid Swiidinter switch
 * Nodon Octan remote
+* ~~1 x Fibaro Door / Window Sensor FGK-10x with a waterproof DS18B20 temperature sensor to monitor swimming pool water temperature~~
 ### Other devices:
 * WeMo Link (to control outside bulbs)
 * WeMo Maker (to control outside fence)
