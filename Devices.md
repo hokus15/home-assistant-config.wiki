@@ -9,8 +9,6 @@ List of devices controlled by Home-Assistant.
 * Nodon Octan remote
 ### Other devices:
 * WeMo Link (to control outside bulbs)
-* ~~WeMo Insight (to control swimming pool pump)~~
-* ~~WeMo Switch (to control night light)~~
 * WeMo Maker (to control outside fence)
 * Foscam C1 camera
 * Foscam Fi9853EP camera
@@ -26,6 +24,8 @@ List of devices controlled by Home-Assistant.
 * Efergy energy meter
 * HP Photosmart 5520 printer
 * QNAP TS-110 NAS
+* Sonoff TH10 with DS18B20 sensor to monitor water temperature with [Tasmota](https://github.com/arendst/Sonoff-Tasmota) (to control swimming pool pump)
+* ~~WeMo Insight (to control swimming pool pump)~~
+* ~~WeMo Switch (to control night light)~~
 * ~~Amazon Dash button~~
 * ~~Sonoff basic with [Tasmota](https://github.com/arendst/Sonoff-Tasmota) (to control swimming pool pump)~~
-* Sonoff TH10 with DS18B20 sensor to monitor water temperature with [Tasmota](https://github.com/arendst/Sonoff-Tasmota) (to control swimming pool pump)
