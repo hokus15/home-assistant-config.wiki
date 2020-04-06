@@ -22,11 +22,11 @@ To be able to notify motion detection attaching videos or images I've created th
 
 `home/camera/camera1/motion/attributes`:
 
-`{
-  "event_type": "motion",
-  "camera": "<camera_id>",
-  "camera_name": "<camera_name>",
-  "camera_entity_id": "<camera.entity>",
-  "detection_entity_id": "<entity to turn on/off motion detection>",
-  "file_path": "<file_path>"
-}`
+> {
+>   "event_type": "motion",
+>   "camera": "<camera_id>",
+>   "camera_name": "<camera_name>",
+>   "camera_entity_id": "<camera.entity>",
+>   "detection_entity_id": "<entity to turn on/off motion detection>",
+>   "file_path": "<file_path>"
+> }
