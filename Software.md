@@ -1,20 +1,16 @@
-### Software installed in the Pi:
-* [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
-* [Nmap](https://nmap.org/)
-* [Apache2](https://httpd.apache.org/)
-* [Shell In a Box](https://code.google.com/archive/p/shellinabox/)
-* [NUT](http://networkupstools.org/)
-* [Mosquitto](https://mosquitto.org/)
-* [vsftpd FTP server](https://security.appspot.com/vsftpd.html)
-* [incron](http://inotify.aiken.cz/)
-* [CUPS](https://wiki.archlinux.org/index.php/CUPS)
-* [HPLIP](http://hplipopensource.com/hplip-web/index.html)
-* [Home Assistant](https://home-assistant.io/)
-* [Dasher](https://github.com/maddox/dasher)
-* [Let's Encrypt](https://letsencrypt.org/)
+## Software installed in the Pi:
+[Hass.io](https://www.home-assistant.io/hassio/)
+### Hass.io addons
+* [FTP](https://github.com/hassio-addons/addon-ftp)
+* [MariaDB](https://github.com/home-assistant/hassio-addons/tree/master/mariadb)
+* [Mosquitto broker](https://github.com/home-assistant/hassio-addons/tree/master/mosquitto)
+* [Network UPS Tools](https://github.com/hassio-addons/addon-nut)
+* [Nginx Proxy Manager](https://github.com/hassio-addons/addon-nginx-proxy-manager)
+* [Node-RED](https://github.com/hassio-addons/addon-node-red)
+* [Samba Share](https://github.com/home-assistant/hassio-addons/tree/master/samba)
+* [Terminal & SSH](https://github.com/home-assistant/hassio-addons/tree/master/ssh)
 
-### Software installed in mobile devices:
+## Software installed on mobile devices:
 * [Telegram](https://www.telegram.org/)
 * [Tasker](http://tasker.dinglisch.net)
 * [MQTT Publisher Plugin](https://play.google.com/store/apps/details?id=net.nosybore.mqttpublishplugin)
-* [Beacon Locator](https://play.google.com/store/apps/details?id=com.samebits.beacon.locator) app
