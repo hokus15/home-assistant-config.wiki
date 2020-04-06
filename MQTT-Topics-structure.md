@@ -21,7 +21,7 @@ Topic to receive motion detection updates for the camera named `camera1` would b
 To be able to notify motion detection attaching videos or images I've created the following suffix topic:
 
 `home/camera/camera1/motion/attributes`:
-`
+``
  {
    "event_type": "motion",
    "camera": "<camera_id>",
@@ -30,4 +30,4 @@ To be able to notify motion detection attaching videos or images I've created th
    "detection_entity_id": "<entity to turn on/off motion detection>",
    "file_path": "<file_path>"
  }
-`
+``
