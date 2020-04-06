@@ -4,21 +4,19 @@ After a while working with MQTT I've a bunch variety of different topic names wi
 ## Format
 `<prefix>/<component>/<object_id>[/<suffix>]`
 
-`<prefix>`:  One of > home, > phone or > car
-`<component>`: Component name: > alarm_control_panel, > binary_sensor, > camera, > cover, > fan, > climate, > light, > lock, > sensor, > switch, > vacuum
+`<prefix>`:  One of `home`, `phone` or `car`
+
+`<component>`: Home-Assistant component name: `alarm_control_panel`, `binary_sensor`, `camera`, `cover`, `fan`, `climate`, `light`, `lock`, `sensor`, `switch`, `vacuum`.
+
 `<object_id>`: The ID of the device.
+
 `<suffix>` (Optional): May be used to add additional topic hierarchy
 
 ### Examples
-`home/camera/recibidor/motion`: may have the following values: > ON or > OFF 
+
+Topic to receive motion detection updates for the camera named `camera1` would be:
+
+`home/camera/camera1/motion`: may have the following values: `ON` or `OFF` 
 
 `home/camera/recibidor/motion/attributes` 
-`{`
-  `"event_type": "motion",`
-  `"camera": "<camera_id>",`
-  `"camera_name": "<camera_name>",`
-  `"camera_entity_id": "<camera.entity>",`
-  `"detection_entity_id": "<entity to turn on/off motion detection>",`
-  `"file_path": "<file_path>"`
-`}`
 
