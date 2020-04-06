@@ -22,7 +22,7 @@ To be able to notify motion detection attaching videos or images I've created th
 
 `home/camera/camera1/motion/attributes`:
 
-``
+`
  {
 
    "event_type": "motion",
@@ -39,4 +39,4 @@ To be able to notify motion detection attaching videos or images I've created th
 
  }
 
-``
+`
