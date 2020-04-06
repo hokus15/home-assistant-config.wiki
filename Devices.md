@@ -21,7 +21,7 @@ List of devices controlled by Home-Assistant.
 * APC Back-UPS 650VA UPS
 * Chromecast2
 * Chromecast audio
-* 2 x Amazon Firestick TV
+* 2 x Amazon Fire Stick TV
 * Logitech Squeezebox
 * Efergy energy meter
 * HP Photosmart 5520 printer
