@@ -1,4 +1,4 @@
-# MQTT Topics Structure
+# Topic name structure
 After a while working with MQTT I've a big variety of different topic names with no common structure. At some point I've decided to harmonize and standarize my MQTT topic names using the following rules:
  
 ## Format
