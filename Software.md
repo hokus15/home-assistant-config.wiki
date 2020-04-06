@@ -1,5 +1,5 @@
 ## Software installed in the Pi:
-![Home-Assistant version](https://img.shields.io/badge/dynamic/json?color=blue&label=Home-Assistant&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhokus15%2Fhome-assistant-config%2Fmaster%2Fconfig%2FHA_VERSION.json&logo=home-assistant) running in [Hass.io](https://www.home-assistant.io/hassio/)
+[Hass.io](https://www.home-assistant.io/hassio/) running ![Home-Assistant version](https://img.shields.io/badge/dynamic/json?color=blue&label=Home-Assistant&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhokus15%2Fhome-assistant-config%2Fmaster%2Fconfig%2FHA_VERSION.json&logo=home-assistant) with the following addons installed
 ### Hass.io addons
 * [FTP](https://github.com/hassio-addons/addon-ftp)
 * [MariaDB](https://github.com/home-assistant/hassio-addons/tree/master/mariadb)
