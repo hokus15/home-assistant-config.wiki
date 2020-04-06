@@ -1,5 +1,6 @@
 * [Software](https://github.com/hokus15/home-assistant-config/wiki/Software)
 * [Devices](https://github.com/hokus15/home-assistant-config/wiki/Devices)
+* [MQTT topic names structure](https://github.com/hokus15/home-assistant-config/wiki/MQTT-Topics-structure)
 * [Automations](https://github.com/hokus15/home-assistant-config/wiki/Automations)
   * [Open fence automatically when I arrive home in my car](https://github.com/hokus15/home-assistant-config/wiki/Open-fence-automatically-when-I-arrive-home-in-my-car)
 * [Presence detection](https://github.com/hokus15/home-assistant-config/wiki/Presence-detection)
